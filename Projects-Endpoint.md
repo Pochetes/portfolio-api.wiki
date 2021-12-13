@@ -8,7 +8,7 @@ Contains information about the projects that I have created which include the pr
 - `PATCH` /projects/{ projectId } --> Updates a specific project by id.
 - `DELETE` /projects/{ projectId } --> Deletes a specific project by id.
 
-### Sample API Response
+Sample API Response
 ```json
 {
     "projects": [
