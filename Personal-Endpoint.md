@@ -6,7 +6,7 @@ Contains information about my personal life such as my full name, email, contact
 - `GET` **/personal/info** --> Retrieves the main details about me: full name, email and description
 - `PUT` **/personal/info** --> Updates the main details about me (should only be the description)
 
-## Sample API Response
+### Sample API Response
 ```json
 {
     "firstName": "Roberto",
@@ -22,7 +22,7 @@ Contains information about my personal life such as my full name, email, contact
 - `GET` **/personal/interests/{ interestId }** --> Retrieves one of my many topic of interests.
 - `PATCH` **/personal/interests/{ interestId }** --> Updates the specific topic of interest and/or image
 
-## Sample API Response
+### Sample API Response
 ```json
     "interests": [
         {
@@ -54,7 +54,7 @@ Contains information about my personal life such as my full name, email, contact
 - `POST` **/personal/skills** --> Creates a new technical skill.
 - `DELETE` **/personal/skills/{ skillId } --> Deletes a specific technical skill
 
-## Sample API Response
+### Sample API Response
 ```json
     "skills": [
         {
@@ -80,7 +80,7 @@ Contains information about my personal life such as my full name, email, contact
 - `GET` **/personal/contact/{ contactId }** --> Retrieves a specific point of communication.
 - `POST` **/personal/contact** --> Creates a new point of communication.
 
-## Sample API Response
+### Sample API Response
 ```json
     "contact": [
         {
