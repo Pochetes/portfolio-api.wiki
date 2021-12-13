@@ -38,3 +38,21 @@ Sample API Response
     ]
 }
 ```
+
+# Parameters
+
+## Path Parameters
+Parameter | Required/Optional | Description | Type
+------ | -------- | -------- | -------- 
+{ `experienceId` } | `integer` | required | The value for the `Experiences` object you want to look up.
+
+## Query Parameters 
+
+/experiences
+Parameter | Required/Optional | Description | Type
+------ | -------- | -------- | --------
+`company` | `string` | optional | The name of the company I work(ed) for.
+`position` | `string` | optional | The name of the position I took during the company.
+`dateStarted` | `string` | optional | The starting date in the [ month, year ] format.
+`dateEnded` | `string` | required | The ending date in the [ month, year ] format.
+`image` | `string` | required | The image of the company I work(ed) for.
