@@ -36,3 +36,20 @@ Contains information about the projects that I have created which include the pr
     ]
 }
 ```
+
+# Parameters
+
+## Path Parameters
+Parameter | Required/Optional | Description | Type
+------ | -------- | -------- | -------- 
+{ `projectId` } | `integer` | required | The value for the `Project` object you want to look up.
+
+## Query Parameters 
+
+/projects
+Parameter | Required/Optional | Description | Type
+------ | -------- | -------- | --------
+`title` | `string` | optional | The title of the project I work(ed) on.
+`description` | `string` | optional | The description of the project that I work(ed) on.
+`image` | `string` | optional | The image of the project website or pictures.
+`link` | `string` | required | The link to the Github repository of the project.
