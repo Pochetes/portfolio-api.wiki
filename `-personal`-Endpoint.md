@@ -1,6 +1,4 @@
-All about my endpoints!
-
-# `/personal`
+Contains information about my personal life such as my full name, email, contact links, skills, interests and a brief description about me.
 
 ## Info
 - `GET` **/personal/info** --> Retrieves the main details about me: full name, email and description
