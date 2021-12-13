@@ -1,6 +1,6 @@
 Contains information about my work experiences including where I worked at, for how long and my position thereof.
 
-# `/experiences` Methods
+# Methods
 
 - `GET` /experiences --> Retrieves all my experiences.
 - `GET` /experiences/{ experienceId } --> Retrieves one specific experience of mine.
